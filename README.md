@@ -7,7 +7,7 @@ Windows 10 / 11, nothing else to install.
 
 ## Install
 
-Download [AutoTyper-Setup.exe](AutoTyper-Setup.exe?raw=true) and run it.
+Download [AutoType-Setup.exe](AutoType-Setup.exe?raw=true) and run it.
 The app is not code-signed, so Windows may warn you: choose **More info → Run anyway**.
 
 ## Use

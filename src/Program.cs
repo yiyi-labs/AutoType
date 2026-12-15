@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace AutoTyper
+namespace AutoType
 {
     internal static class Program
     {
@@ -10,8 +10,8 @@ namespace AutoTyper
         private static void Main(string[] args)
         {
             bool first;
-            using (new Mutex(true, "AutoTyper.SingleInstance", out first))
-            using (var show = new EventWaitHandle(false, EventResetMode.AutoReset, "AutoTyper.Show"))
+            using (new Mutex(true, "AutoType.SingleInstance", out first))
+            using (var show = new EventWaitHandle(false, EventResetMode.AutoReset, "AutoType.Show"))
             {
                 if (!first)
                 {

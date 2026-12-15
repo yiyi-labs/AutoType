@@ -3,13 +3,13 @@ using System.Drawing;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-namespace AutoTyper
+namespace AutoType
 {
     // The icon at the bottom right of the screen, and the "start with Windows" switch.
     internal static class Tray
     {
         private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
-        private const string RunName = "AutoTyper";
+        private const string RunName = "AutoType";
 
         public static NotifyIcon Create(Icon icon, Action open)
         {

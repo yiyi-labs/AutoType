@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace AutoTyper
+namespace AutoType
 {
     // Types text so that it arrives unchanged, even in editors that indent and close brackets by themselves.
     internal static class Typer

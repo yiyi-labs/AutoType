@@ -3,7 +3,7 @@ using System.Runtime.InteropServices;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace AutoTyper
+namespace AutoType
 {
     // Everything that talks to Windows directly.
     internal static class Win32

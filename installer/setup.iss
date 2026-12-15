@@ -6,7 +6,7 @@
 AppId={{7C1B6E0A-4D2F-4B8E-9A53-2E6F0C9D41A7}
 AppName={#AppName}
 AppVersion={#AppVersion}
-DefaultDirName={autopf}\AutoTyper
+DefaultDirName={autopf}\AutoType
 DisableProgramGroupPage=yes
 DisableWelcomePage=no
 DisableDirPage=no
@@ -14,10 +14,10 @@ DisableDirPage=no
 PrivilegesRequired=lowest
 CloseApplications=force
 OutputDir=..
-OutputBaseFilename=AutoTyper-Setup
+OutputBaseFilename=AutoType-Setup
 SetupIconFile=..\assets\app.ico
 WizardSmallImageFile=..\assets\app.png
-UninstallDisplayIcon={app}\AutoTyper.exe
+UninstallDisplayIcon={app}\AutoType.exe
 WizardStyle=modern
 Compression=lzma2
 SolidCompression=yes
@@ -97,20 +97,20 @@ Name: "desktopicon"; Description: "创建桌面快捷方式"
 Name: "startup"; Description: "开机自动启动（在右下角常驻）"; Flags: unchecked
 
 [Files]
-Source: "..\dist\AutoTyper.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\dist\AutoType.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\{#AppName}"; Filename: "{app}\AutoTyper.exe"
-Name: "{autodesktop}\{#AppName}"; Filename: "{app}\AutoTyper.exe"; Tasks: desktopicon
+Name: "{autoprograms}\{#AppName}"; Filename: "{app}\AutoType.exe"
+Name: "{autodesktop}\{#AppName}"; Filename: "{app}\AutoType.exe"; Tasks: desktopicon
 
 [Registry]
 ; Removed on uninstall even when the switch was turned on later from the tray menu.
-Root: HKCU; Subkey: "{#RunKey}"; ValueType: none; ValueName: "AutoTyper"; Flags: uninsdeletevalue
-Root: HKCU; Subkey: "{#RunKey}"; ValueType: string; ValueName: "AutoTyper"; ValueData: """{app}\AutoTyper.exe"" --tray"; Tasks: startup
+Root: HKCU; Subkey: "{#RunKey}"; ValueType: none; ValueName: "AutoType"; Flags: uninsdeletevalue
+Root: HKCU; Subkey: "{#RunKey}"; ValueType: string; ValueName: "AutoType"; ValueData: """{app}\AutoType.exe"" --tray"; Tasks: startup
 
 [Run]
-Filename: "{app}\AutoTyper.exe"; Description: "{cm:LaunchProgram,{#AppName}}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\AutoType.exe"; Description: "{cm:LaunchProgram,{#AppName}}"; Flags: nowait postinstall skipifsilent
 
 [UninstallRun]
 ; The program lives in the tray, so end it before its file is removed.
-Filename: "{sys}\taskkill.exe"; Parameters: "/f /im AutoTyper.exe"; Flags: runhidden; RunOnceId: "quit"
+Filename: "{sys}\taskkill.exe"; Parameters: "/f /im AutoType.exe"; Flags: runhidden; RunOnceId: "quit"
